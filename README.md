@@ -11,3 +11,11 @@ $100.M: Regular restaurant in shopping mall or corner/strip mall like a diner/di
 $10.0B: Standalone restaurant like Mastros, Flemings, Burrata, or HillStone Restaurant Group restaurant like Houston's Irvine.
 
 $1.00T: Landmark mega-restaurant like French Laundry in Yountville, CA, or Noma in Copenhagen, Denmark.
+
+## Specification
+
+Version 0.1, draft:
+
+- [docs/SPEC.md](docs/SPEC.md): all five price levels
+- [docs/TIER-10K.md](docs/TIER-10K.md): the $10.0K kitchen in detail
+- `data/tier-10k.json`: every price and assumption. Check it with `python3 tools/tier.py`

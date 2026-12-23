@@ -1,0 +1,43 @@
+{
+ "tier": "$10.0K", "revision": "0.1", "priced_on": "2026-12-23",
+ "ceiling_usd": 10000, "monthly_fraction": 0.3333333333, "sales_tax": 0.08,
+ "items": [
+  {"id":"circulator","name":"Anova Precision Cooker 3.0","qty":1,"list":229.00,"now":169.99,"basis":"quoted","life_y":5,"src":"https://www.tasteofhome.com/article/anova-sous-vide/ ; https://the-gadgeteer.com/2026/12/09/anova-precision-cooker-3-sous-vide-deal/"},
+  {"id":"oven","name":"Anova Precision Oven 2.0","qty":1,"list":1299.00,"now":1299.00,"basis":"quoted","life_y":5,"src":"https://www.highendkitchenappliances.com/appliances/anova-precision-oven-2"},
+  {"id":"pizza","name":"Ooni Volt 2","qty":1,"list":699.00,"now":699.00,"basis":"quoted","life_y":7,"src":"https://pizzaovenhq.com/reviews/ooni-volt-2/"},
+  {"id":"knives","name":"Gunter Wilhelm PREMIER ProCut 11-Piece Chef Block Set","qty":1,"list":1017.00,"now":1017.00,"basis":"quoted","life_y":20,"src":"https://gunterwilhelm.com/11-piece-cutlery-set-knife-block-premier"},
+  {"id":"pans","name":"HexClad Hybrid Fry Pan Set with Lids, 6pc (8, 10, 12 in)","qty":1,"list":399.00,"now":329.00,"basis":"quoted","life_y":8,"src":"https://hexclad.com/products/6pc-hexclad-set-w-lids"},
+  {"id":"dutch","name":"Le Creuset Signature Round Deep Oven, 6.5 qt","qty":1,"list":460.00,"now":289.99,"basis":"quoted","life_y":25,"src":"https://www.lecreuset.com/signature-round-deep-oven-p%C3%AAche-6-5-qt/21195026423071.html"},
+  {"id":"skillet","name":"Le Creuset Signature Skillet, 10.25 in","qty":1,"list":239.95,"now":239.95,"basis":"quoted","life_y":25,"src":"https://www.crateandbarrel.com/le-creuset-signature-6.5-qt.-thyme-enameled-cast-iron-deep-round-dutch-oven/s610858"},
+  {"id":"mixer","name":"KitchenAid 6 qt Bowl-Lift Stand Mixer (KSM60)","qty":1,"list":419.99,"now":329.99,"basis":"quoted","life_y":12,"src":"https://standmixerrepair.com/kitchenaid-6-quart-bowl-lift/"},
+  {"id":"induction","name":"Duxtop 9600LS portable induction burner","qty":2,"list":116.99,"now":116.99,"basis":"quoted","life_y":5,"src":"https://thebestpicker.com/best-portable-induction-cooktops/"},
+  {"id":"fridge","name":"Bosch 500 Series 24 in refrigerator/freezer, 12.8 cu ft (B24CB50ESS)","qty":1,"list":3299.00,"now":3299.00,"basis":"quoted","life_y":12,"src":"https://www.fergusonhome.com/counter-depth-refrigerator/c116309"},
+  {"id":"bot","name":"Grab-a-Bot Private Chef Bot, level 0 software (no hardware)","qty":1,"list":0,"now":0,"basis":"project","life_y":3,"src":"https://github.com/bcroner/GrabABot"}
+ ],
+ "gadgets": [
+  ["Stainless work table, 48 x 24 in",2,150,15], ["8 qt stockpot + 3 qt saucepan, induction-ready",1,120,15],
+  ["12 qt sous vide container, lid, rack",1,45,8], ["Vacuum sealer",1,90,5], ["Instant-read thermometer",2,20,5],
+  ["Digital scale, 11 lb x 1 g",1,25,5], ["Sheet pans and racks sized to the oven",1,60,8], ["1 lb loaf pans",2,20,10],
+  ["Mixing bowls, set",1,40,15], ["Pizza peel, turning tool, dough boxes",1,60,8], ["Cutting boards, color-coded",1,60,4],
+  ["Spatulas, tongs, ladle, whisk, peeler, grater, rolling pin",1,90,6], ["Measuring cups and spoons, colander, sieve",1,45,10],
+  ["Food storage containers, set",1,70,4], ["Wash tubs, drying rack",1,40,5], ["Oven gloves and trivets",1,30,3],
+  ["ABC fire extinguisher, fire blanket",1,65,8], ["Smoke/CO alarm",1,40,7], ["Plug-in power meter, outlet tester",1,40,8],
+  ["First-aid kit with burn dressings, knife-block lock",1,40,4]
+ ],
+ "range_option": {"name":"Summit 24 in induction range, 240 V, replaces both burners","list":1811.25,"src":"https://www.homedepot.com/b/Appliances-Ranges-Induction-Ranges-Single-Oven-Induction-Ranges/24-in/N-5yc1vZc9pwZ1z0yhyq"},
+ "family": [["father","M19-50"],["mother","F19-50"],["child 1","M14-18"],["child 2","F12-13"],["child 3","C9-11"],["child 4","C6-8"],["child 5","C4-5"],["child 6","C2-3"]],
+ "food_plan": "moderate", "household_adj_7plus": 0.90,
+ "usda_july_2026": {
+  "_src":"USDA Food Plans, July 2026, as republished at https://duneed.app/tools/grocery-budget-calculator (low, moderate, liberal; $/person/month)",
+  "C2-3":[173.80,207.40,252.60],"C4-5":[179.30,221.90,268.30],"C6-8":[262.80,305.10,357.00],"C9-11":[271.60,350.20,408.20],
+  "F12-13":[269.60,322.20,401.50],"M14-18":[322.10,403.70,474.70],"F19-50":[276.10,337.10,430.20],"M19-50":[317.40,398.70,487.50]},
+ "monthly_other": {"subscriptions: Anova oven app + cooker app":3.98,"consumables: bags, parchment, detergent, filters (allowance)":75,"maintenance and repairs (allowance)":60},
+ "kwh_usd": 0.182,
+ "circuit": {"volts":120,"amps":15,"continuous_hours":3,"continuous_fraction":0.8},
+ "appliances": {"_note":"watts = maximum; duty = assumed average fraction of maximum while in use",
+  "oven":[1800,0.55],"pizza":[1600,0.70],"induction":[1800,0.45],"circulator":[1100,0.30],"mixer":[500,0.60],"fridge":[200,0.30]},
+ "schedules": {
+  "weekday": {"weight":6,"runs":[["U","fridge",0,24],["H","induction",6.25,7.0],["H","induction",11.75,12.25],["U","mixer",14.0,14.25],["H","oven",16.0,17.0],["U","circulator",16.0,18.25],["H","induction",17.0,18.5]]},
+  "pizza night": {"weight":1,"runs":[["U","fridge",0,24],["H","induction",6.25,7.0],["H","induction",11.75,12.25],["U","mixer",12.5,12.75],["H","oven",14.5,15.5],["H","pizza",17.5,18.5]]}
+ }
+}
