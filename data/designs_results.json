@@ -1,0 +1,233 @@
+{
+ "circulator": {
+  "code": "SB-CIR",
+  "results": {
+   "heat_up_min": 30.53,
+   "hold_w": 120,
+   "element_w_cm2": 4.863,
+   "line_a": 9.167,
+   "bath_turnovers_per_min": 0.7018
+  },
+  "checks": {
+   "heats 12 qt from 20 to 60 C in 35 min": true,
+   "element at or below 8 W/cm2": true
+  }
+ },
+ "oven": {
+  "code": "SB-OVN",
+  "results": {
+   "volume_l": 34.94,
+   "loss_at_max_w": 300.8,
+   "preheat_min": 12.49,
+   "case_c": 52.2,
+   "steam_g_min": 19.17,
+   "tank_min_full_steam": 125.2,
+   "installed_w": 3500
+  },
+  "checks": {
+   "holds 250 C on one third of its power": true,
+   "case at or below 55 C": true,
+   "preheats in 15 min": true,
+   "elements exceed the limit, so firmware must share power": true
+  }
+ },
+ "pizza": {
+  "code": "SB-PIZ",
+  "results": {
+   "power_w": 1600,
+   "stone_kg": 2.774,
+   "loss_at_max_w": 238.0,
+   "preheat_min": 32.76,
+   "case_c": 53.22,
+   "pizza_heat_kj": 183.3,
+   "pizza_draw_w": 1833.0,
+   "recovery_s": 34.59,
+   "stone_drop_c": 16.98,
+   "cycle_min": 3.243
+  },
+  "checks": {
+   "on one circuit": true,
+   "holds 450 C on one third of its power": true,
+   "case at or below 55 C": true,
+   "preheats in 40 min": true,
+   "5 pizzas in 40 min": true
+  }
+ },
+ "knives": {
+  "code": "SB-KNF",
+  "results": {
+   "chef_8in": {
+    "length_mm": 203,
+    "height_mm": 48,
+    "grind_deg_per_side": 1.283
+   },
+   "santoku_7in": {
+    "length_mm": 178,
+    "height_mm": 46,
+    "grind_deg_per_side": 1.339
+   },
+   "slicer_10in": {
+    "length_mm": 254,
+    "height_mm": 32,
+    "grind_deg_per_side": 1.924
+   },
+   "bread_8in": {
+    "length_mm": 203,
+    "height_mm": 34,
+    "grind_deg_per_side": 1.811
+   },
+   "boning_6in": {
+    "length_mm": 152,
+    "height_mm": 24,
+    "grind_deg_per_side": 2.565
+   },
+   "utility_5in": {
+    "length_mm": 127,
+    "height_mm": 26,
+    "grind_deg_per_side": 2.368
+   },
+   "paring_3_5in": {
+    "length_mm": 89,
+    "height_mm": 21,
+    "grind_deg_per_side": 2.93
+   },
+   "birds_beak_2_5in": {
+    "length_mm": 64,
+    "height_mm": 18,
+    "grind_deg_per_side": 3.418
+   },
+   "pieces": 11
+  },
+  "checks": {
+   "11 pieces": true,
+   "edge steeper than the grind on every blade": true
+  }
+ },
+ "pans": {
+  "code": "SB-PAN",
+  "results": {
+   "8in": {
+    "base_d_mm": 150.4,
+    "body_kg": 0.5513,
+    "to_200c_s_at_1500w": 42.19,
+    "rim_heat_fraction": 0.9733
+   },
+   "10in": {
+    "base_d_mm": 188.0,
+    "body_kg": 0.8158,
+    "to_200c_s_at_1500w": 62.43,
+    "rim_heat_fraction": 0.9588
+   },
+   "12in": {
+    "base_d_mm": 225.6,
+    "body_kg": 1.133,
+    "to_200c_s_at_1500w": 86.67,
+    "rim_heat_fraction": 0.9013
+   },
+   "wall_mm": 2.8
+  },
+  "checks": {
+   "8 in rim keeps 80% of the base's temperature rise": true,
+   "10 in rim keeps 80% of the base's temperature rise": true,
+   "12 in rim keeps 80% of the base's temperature rise": true
+  }
+ },
+ "dutch": {
+  "code": "SB-DUT",
+  "results": {
+   "brimful_l": 5.695,
+   "brimful_qt": 6.017,
+   "body_kg_no_handles": 4.356
+  },
+  "checks": {
+   "6 qt within 3%": true
+  }
+ },
+ "skillet": {
+  "code": "SB-SKL",
+  "results": {
+   "brimful_l": 2.169,
+   "brimful_qt": 2.291,
+   "body_kg_no_handles": 2.531
+  },
+  "checks": {
+   "body at or below 3.0 kg": true
+  }
+ },
+ "induction": {
+  "code": "SB-IND",
+  "results": {
+   "resonant_cap_uF": 0.4886,
+   "q_loaded": 2.468,
+   "max_coil_w_at_resonance": 2121.0,
+   "coil_a_rms": 17.16,
+   "cap_v_peak": 465.8,
+   "heat_in_case_w": 175.0,
+   "sum_zones_w": 3200
+  },
+  "checks": {
+   "bridge can reach full zone power": true,
+   "above hearing, 20 kHz": true,
+   "zones exceed the limit, so firmware must share power": true
+  }
+ },
+ "fridge": {
+  "code": "SB-REF",
+  "results": {
+   "fresh_l": 234.6,
+   "freezer_l": 96.51,
+   "total_cu_ft": 11.69,
+   "height_mm": 1805,
+   "gain_fresh_w": 35.49,
+   "gain_freezer_w": 20.28,
+   "run_fraction": 0.5525,
+   "kwh_day": 0.9757,
+   "kwh_year": 356.1,
+   "us_limit_kwh_year": 434.7,
+   "us_limit_2030_kwh_year": 373.8,
+   "chill_10kg_food_h": 4.063
+  },
+  "checks": {
+   "11 cu ft or more usable": true,
+   "compressor idle at least 30% of the time at 90 F": true,
+   "meets the 2030 U.S. energy limit on paper": true,
+   "isobutane charge under one half of the limit": true,
+   "fits 600 mm wide": true
+  }
+ },
+ "mixer": {
+  "code": "SB-MIX",
+  "results": {
+   "hook_run_w": 161.3,
+   "hook_peak_w": 288.0,
+   "motor_run_w": 196.7,
+   "motor_peak_w": 351.2,
+   "motor_torque_peak_nm": 1.129,
+   "motor_rpm_at_hook_speed": 2970,
+   "motor_rpm_at_whisk_speed": 7560,
+   "dough_warm_c_per_min": 1.728,
+   "tip_resist_nm": 22.07
+  },
+  "checks": {
+   "motor covers the running load": true,
+   "short peaks within 1.5x motor rating": true,
+   "bowl drops clear of the 150 mm hook": true,
+   "whisk speed within the motor's top speed": true,
+   "8 min of kneading warms dough 15 C at most, with no cooling": true
+  }
+ },
+ "bot": {
+  "code": "SB-BOT",
+  "results": {
+   "reach_mm": 700,
+   "shoulder_static_nm": 23.69,
+   "elbow_static_nm": 8.24,
+   "energy_at_max_speed_j": 0.1656
+  },
+  "checks": {
+   "shoulder has its margin": true,
+   "elbow has its margin": true,
+   "moving energy below 1 J": true
+  }
+ }
+}

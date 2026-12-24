@@ -1,0 +1,17 @@
+{
+ "SPDX-License-Identifier": "AGPL-3.0-or-later", "revision": "0.1", "units": "mm, kg, W, C unless the name says otherwise",
+ "ambient_c": 25, "circuit_w": 1800,
+ "circulator": {"code":"SB-CIR","heater_w":1100,"bath_l":11.4,"start_c":20,"target_c":60,"lid_loss_w":120,"element_d":8,"element_len":900,"flow_l_min":8,"tube_d":58,"tube_h":190,"head_w":84,"head_d":84,"head_h":120,"min_immersion":70},
+ "oven": {"code":"SB-OVN","cavity":[420,320,260],"insul":40,"k_insul":0.055,"case_t":1.0,"liner_t":0.8,"max_c":250,"ring_w":1400,"broil_w":1200,"boiler_w":900,"limit_w":1750,"glass_u":2.5,"door_t":45,"tank_l":2.4,"base_h":70,"rack_glass_kg":3.2},
+ "pizza": {"code":"SB-PIZ","cavity":[360,360,95],"stone":[340,340,12],"insul":45,"k_insul":0.032,"max_c":450,"top_w":950,"bottom_w":650,"glass_u":6,"window":[280,65],"liner_kg":2.6,"case_t":1.0,"base_h":45,"pizza_kg":0.40,"bake_s":100},
+ "knives": {"code":"SB-KNF","steel":"X50CrMoV15 (1.4116), 55-57 HRC","spine_t":2.5,"edge_deg_per_side":15,"behind_edge_t":0.35,
+   "blades": {"chef_8in":[203,48],"santoku_7in":[178,46],"slicer_10in":[254,32],"bread_8in":[203,34],"boning_6in":[152,24],"utility_5in":[127,26],"paring_3_5in":[89,21],"birds_beak_2_5in":[64,18]},
+   "others":["shears","honing_rod","locking_block"]},
+ "pans": {"code":"SB-PAN","rim_in":[8,10,12],"base_ratio":0.74,"depth":[42,46,50],"ply":[["304 stainless, cooking face",0.4,7900,500,16],["1050 aluminum core",1.9,2700,900,225],["430 stainless, induction face",0.5,7750,460,26]],"h_loss":35,"coil_r":100},
+ "dutch": {"code":"SB-DUT","inner_d":240,"inner_h":127,"corner_r":18,"wall":4.0,"base":5.0,"rho":7150},
+ "skillet": {"code":"SB-SKL","inner_d":254,"inner_h":45,"draft":8,"wall":3.8,"base":4.8,"rho":7150},
+ "induction": {"code":"SB-IND","size":[600,360,70],"zones_w":[1800,1400],"limit_w":1750,"coil_od":[200,160],"coil_id":50,"coil_uH":90,"loaded_r_ohm":5.5,"f0_khz":24,"line_v":120,"line_eff":0.90,"glass_t":4},
+ "fridge": {"code":"SB-REF","outer_w":600,"outer_d":650,"fresh":[490,520,990],"freezer":[460,470,480],"insul_fresh":55,"insul_freezer":70,"mullion":60,"base_h":150,"door_t":65,"k_foam":0.021,"k_freezer_wall":0.013,"t_fresh":4,"t_freezer":-18,"t_test":32.2,"gasket_w_mk":0.045,"aux_w":5,"compressor_w_at_m23":110,"cop_freezer":1.7,"cop_fresh":2.6,"cop_derate":0.80,"charge_g":50,"charge_limit_g":150},
+ "mixer": {"code":"SB-MIX","bowl_l":5.7,"bowl_d":225,"dough_kg":2.0,"hook_rpm":110,"torque_peak_nm":25,"torque_run_nm":14,"gear_ratio":27,"gear_eff":0.82,"motor_w":350,"motor_rpm":3000,"motor_max_rpm":8000,"whisk_rpm":280,"base":[300,360],"mass_kg":15,"height":490,"lift_travel":165},
+ "bot": {"code":"SB-BOT","upper":350,"fore":350,"m_upper":1.6,"m_elbow":0.8,"m_fore":1.0,"m_wrist":0.9,"payload":1.0,"v_max":0.25,"torque_margin":2.0,"shoulder_nm":50,"elbow_nm":20,"grip_n":30,"rail":900}
+}

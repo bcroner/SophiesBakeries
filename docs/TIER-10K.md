@@ -12,6 +12,8 @@ A complete all-electric kitchen for a family of 8 that fits along one bedroom wa
 | Gas | None |
 | Space | About 10 ft of wall, 24 in deep, plus standing room |
 
+Free, original designs for this equipment are in [designs/](designs/README.md). They are concepts, so this budget still buys everything.
+
 All totals come from [`data/tier-10k.json`](../data/tier-10k.json). Change a price or a child's age there, then run `python3 tools/tier.py`.
 
 ## 1. Where it works
