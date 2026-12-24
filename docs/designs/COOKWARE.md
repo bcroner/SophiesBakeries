@@ -21,6 +21,8 @@ Concept designs, version 0.1. These have no electronics and are the best place t
 
 Plus shears, a honing rod and the block: 11 pieces.
 
+**The chef's knife is ready to prototype:** see its [drawings and making instructions](../../builds/chef-knife/BUILD.md), which replace the concept shape shown here.
+
 - **Steel:** X50CrMoV15 (1.4116), 2.5 mm sheet, hardened to 55 to 57 HRC.
 - **Make it:** cut the outline from the [DXF](../../cad/out/), drill the tang, heat treat, grind both faces from the spine down to 0.35 mm, pin the handles, then sharpen at 15° a side. The bread knife's scallops and all pin holes are in the STEP file, not the DXF.
 - **Handles:** black glass-epoxy or acetal scales, three 5 mm stainless pins, ordinary full tang.
