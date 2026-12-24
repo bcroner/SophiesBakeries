@@ -1,0 +1,315 @@
+{
+ "circulator": {
+  "size_mm": [
+   84,
+   154,
+   318
+  ],
+  "part_volume_cm3": {
+   "skirt_316": 33.02,
+   "impeller": 12.98,
+   "heater_coil": 36.07,
+   "sensor_1": 1.82,
+   "sensor_2_and_cutoff": 1.82,
+   "wet_seal_plate": 25.74,
+   "head_shell": 113.83,
+   "display": 3.86,
+   "stop_button": 2.83,
+   "clamp": 32.56
+  }
+ },
+ "oven": {
+  "size_mm": [
+   500,
+   451,
+   422
+  ],
+  "part_volume_cm3": {
+   "case": 942.87,
+   "liner": 437.21,
+   "insulation": 24577.67,
+   "door_frame": 3877.49,
+   "door_glass_1": 334.4,
+   "door_glass_2": 334.4,
+   "door_glass_3": 334.4,
+   "door_handle": 73.08,
+   "ring_element_1400W": 33.78,
+   "convection_fan": 238.92,
+   "fan_baffle": 69.24,
+   "broil_element_1200W": 57.92,
+   "rack": 83.81,
+   "water_tank_2_4L": 2497.25,
+   "steam_boiler_900W": 483.53,
+   "control_bar": 1438.02,
+   "dial": 18.15,
+   "stop_button": 3.42,
+   "feet": 29.56
+  }
+ },
+ "pizza": {
+  "size_mm": [
+   450,
+   478,
+   244
+  ],
+  "part_volume_cm3": {
+   "case": 714.56,
+   "liner": 290.95,
+   "insulation": 20236.38,
+   "cordierite_stone": 1386.83,
+   "bottom_element_650W": 51.43,
+   "top_element_950W": 72.01,
+   "door": 1789.07,
+   "ceramic_glass_inner": 84.68,
+   "ceramic_glass_outer": 72.8,
+   "door_handle": 53.68,
+   "control_bar": 633.05,
+   "dial_1": 8.62,
+   "dial_2": 8.62,
+   "dial_3": 8.62,
+   "stop_button": 3.42,
+   "feet": 39.58
+  }
+ },
+ "knives": {
+  "size_mm": [
+   748,
+   579,
+   423
+  ],
+  "part_volume_cm3": {
+   "chef_8in_blade": 18.95,
+   "chef_8in_scales": 35.62,
+   "chef_8in_pins": 1.01,
+   "santoku_7in_blade": 18.45,
+   "santoku_7in_scales": 35.62,
+   "santoku_7in_pins": 1.01,
+   "slicer_10in_blade": 18.73,
+   "slicer_10in_scales": 35.62,
+   "slicer_10in_pins": 1.01,
+   "bread_8in_blade": 16.71,
+   "bread_8in_scales": 35.62,
+   "bread_8in_pins": 1.01,
+   "boning_6in_blade": 10.1,
+   "boning_6in_scales": 27.97,
+   "boning_6in_pins": 1.01,
+   "utility_5in_blade": 10.28,
+   "utility_5in_scales": 30.52,
+   "utility_5in_pins": 1.01,
+   "paring_3_5in_blade": 6.61,
+   "paring_3_5in_scales": 20.05,
+   "paring_3_5in_pins": 1.01,
+   "birds_beak_2_5in_blade": 4.92,
+   "birds_beak_2_5in_scales": 16.85,
+   "birds_beak_2_5in_pins": 1.01,
+   "honing_rod": 28.84,
+   "honing_handle": 52.02,
+   "shears_a": 14.12,
+   "shears_b": 14.12,
+   "block": 9944.63,
+   "locking_cover": 418.52,
+   "key_lock": 4.37,
+   "hinge": 12.06
+  }
+ },
+ "pans": {
+  "size_mm": [
+   828,
+   514,
+   102
+  ],
+  "part_volume_cm3": {
+   "p8_430_stainless": 25.81,
+   "p8_aluminum": 94.87,
+   "p8_304_stainless": 19.33,
+   "p8_handle": 33.92,
+   "p8_lid_glass": 122.17,
+   "p8_lid_rim": 12.41,
+   "p8_lid_knob": 9.75,
+   "p10_430_stainless": 37.46,
+   "p10_aluminum": 138.43,
+   "p10_304_stainless": 28.36,
+   "p10_handle": 36.87,
+   "p10_lid_glass": 193.22,
+   "p10_lid_rim": 15.54,
+   "p10_lid_knob": 9.75,
+   "p12_430_stainless": 51.2,
+   "p12_aluminum": 189.97,
+   "p12_304_stainless": 39.08,
+   "p12_handle": 39.84,
+   "p12_lid_glass": 280.49,
+   "p12_lid_rim": 18.68,
+   "p12_lid_knob": 9.75
+  }
+ },
+ "dutch": {
+  "size_mm": [
+   330,
+   248,
+   182
+  ],
+  "part_volume_cm3": {
+   "pot": 679.13,
+   "lid_with_drip_studs": 265.19,
+   "loop_knob": 12.06
+  },
+  "brimful_l": 5.695,
+  "body_kg": 4.86
+ },
+ "induction": {
+  "size_mm": [
+   600,
+   360,
+   84
+  ],
+  "part_volume_cm3": {
+   "case": 650.44,
+   "glass_ceramic": 863.33,
+   "coil_1": 147.26,
+   "ferrite_1": 39.14,
+   "glass_sensor_1": 1.13,
+   "zone_mark_1": 0.57,
+   "dial_1": 12.71,
+   "coil_2": 90.71,
+   "ferrite_2": 30.74,
+   "glass_sensor_2": 1.13,
+   "zone_mark_2": 0.46,
+   "dial_2": 12.71,
+   "inverter_board": 101.4,
+   "heat_sink": 184.8,
+   "fan_1": 81.66,
+   "fan_2": 81.66,
+   "stop_button": 4.52
+  }
+ },
+ "fridge": {
+  "size_mm": [
+   808,
+   1173,
+   1805
+  ],
+  "part_volume_cm3": {
+   "cabinet_and_foam": 251698.68,
+   "compressor_R600a": 1210.88,
+   "condenser_and_fan": 2210.0,
+   "fresh_evaporator": 1548.0,
+   "freezer_evaporator": 3360.0,
+   "shelf_1": 1113.2,
+   "shelf_2": 1113.2,
+   "shelf_3": 1113.2,
+   "crisper": 1665.24,
+   "freezer_drawer_1": 1222.22,
+   "freezer_drawer_2": 1222.22,
+   "freezer_drawer_3": 1222.22,
+   "fresh_door": 41548.02,
+   "freezer_door": 25860.47,
+   "feet": 100.53
+  }
+ },
+ "mixer": {
+  "size_mm": [
+   300,
+   360,
+   490
+  ],
+  "part_volume_cm3": {
+   "base": 4078.02,
+   "post_r": 952.87,
+   "post_l": 952.87,
+   "bridge": 1198.67,
+   "motor_350W": 516.06,
+   "gearbox": 594.64,
+   "planet_carrier": 180.96,
+   "tool_shaft": 4.83,
+   "dough_hook": 33.07,
+   "bowl_6qt": 152.27,
+   "lift_table": 212.06,
+   "lift_column": 412.18,
+   "speed_dial": 27.37,
+   "stop_button": 8.48,
+   "bowl_guard": 34.98
+  }
+ },
+ "bot": {
+  "size_mm": [
+   900,
+   238,
+   498
+  ],
+  "part_volume_cm3": {
+   "rail": 1890.0,
+   "carriage": 470.8,
+   "turret": 665.23,
+   "shoulder": 731.24,
+   "upper_arm": 1056.67,
+   "elbow": 439.61,
+   "forearm": 743.3,
+   "wrist": 203.58,
+   "tool_flange": 99.71,
+   "gripper_body": 147.06,
+   "finger_r": 20.8,
+   "finger_l": 20.8,
+   "camera": 23.46,
+   "stop_button": 64.72,
+   "stop_box": 241.35,
+   "guard": 1886.57
+  }
+ },
+ "table": {
+  "size_mm": [
+   1219,
+   610,
+   900
+  ],
+  "part_volume_cm3": {
+   "top_304_1_2mm": 1792.84,
+   "shelf": 14690.0,
+   "legs": 4638.8
+  }
+ },
+ "skillet": {
+  "size_mm": [
+   431,
+   260,
+   83
+  ],
+  "part_volume_cm3": {
+   "cast_body": 430.84
+  },
+  "brimful_l": 2.169,
+  "body_kg": 3.08
+ },
+ "tools": {
+  "size_mm": [
+   2400,
+   1545,
+   299
+  ],
+  "part_volume_cm3": {
+   "stockpot_8qt": 393.81,
+   "saucepan_3qt": 235.53,
+   "sheet_pan": 174.96,
+   "cooling_rack": 60.8,
+   "loaf_pan_1lb": 71.22,
+   "mixing_bowls_x3": 257.98,
+   "pizza_peel_13in": 169.83,
+   "turning_peel_8in": 79.27,
+   "bench_scraper": 85.4,
+   "spatula": 20.11,
+   "ladle_8oz": 26.76,
+   "whisk": 55.65,
+   "tongs": 16.49,
+   "rolling_pin": 723.82,
+   "cutting_board": 1964.17,
+   "measuring_cups_x4": 39.67,
+   "colander": 116.28,
+   "scale_11lb_1g": 782.03,
+   "probe_thermometer": 61.46,
+   "sous_vide_lid": 620.4,
+   "vacuum_sealer": 4390.36,
+   "grater": 63.47,
+   "drying_rack": 409.82,
+   "link_meter": 439.27
+  }
+ }
+}

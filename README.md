@@ -19,3 +19,7 @@ Version 0.1, draft:
 - [docs/SPEC.md](docs/SPEC.md): all five price levels
 - [docs/TIER-10K.md](docs/TIER-10K.md): the $10.0K kitchen in detail
 - `data/tier-10k.json`: every price and assumption. Check it with `python3 tools/tier.py`
+
+## Open designs
+
+[docs/designs/](docs/designs/README.md): original, free designs for the $10.0K kitchen's appliances, cookware, knives, tools and robot arm. Concept stage, nothing built or tested yet. Licensed AGPL-3.0-or-later.
