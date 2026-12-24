@@ -23,3 +23,5 @@ Version 0.1, draft:
 ## Open designs
 
 [docs/designs/](docs/designs/README.md): original, free designs for the $10.0K kitchen's appliances, cookware, knives, tools and robot arm. Concept stage, nothing built or tested yet. Licensed AGPL-3.0-or-later.
+
+**First buildable design:** [8 in chef's knife](builds/chef-knife/BUILD.md), with drawings, cutting files and making instructions. No prototype has been made yet.

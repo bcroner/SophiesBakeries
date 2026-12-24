@@ -1,0 +1,11 @@
+{
+ "SPDX-License-Identifier": "AGPL-3.0-or-later",
+ "part": "SB-KNF-01", "name": "Chef's knife, 8 in", "revision": "1.0-rc1", "units": "mm; x from the heel toward the tip, z up from the cutting edge at the heel",
+ "stock_t": 2.5, "behind_edge_t": 0.35, "pre_ht_edge_t": 0.8, "edge_deg_per_side": 15,
+ "heel_h": 48, "tip": [203, 26], "edge_r1": 1600, "edge_r1_end_x": 110, "spine_flat_to_x": 60,
+ "butt_x": -118, "butt_top_z": 44, "butt_bottom_z": 21, "butt_r": 7, "belly": [-62, 18.5], "tang_front": [-14, 22], "choil_r": 6, "heel_break_r": 0.5,
+ "plunge_x": -8, "spine_t": [[0,2.5],[50,2.35],[100,2.0],[150,1.55],[185,1.15],[203,0.8]],
+ "pin_d": 5.0, "hole_d": 5.1, "pins": [[-26,34],[-64,32],[-102,32.5]],
+ "scale_t": 8.0, "scale_front_x": -10, "scale_round_r": 4.0,
+ "rho_g_cm3": {"steel": 7.7, "g10": 1.85, "pin": 7.9}, "yield_mpa_assumed": 1400
+}

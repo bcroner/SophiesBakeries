@@ -2,3 +2,4 @@ cadquery>=2.4
 ezdxf
 numpy
 Pillow
+matplotlib

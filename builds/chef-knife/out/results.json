@@ -1,0 +1,98 @@
+{
+ "edge_r2": 289.91,
+ "edge_join_z": 3.79,
+ "spine_r": 475.75,
+ "length_overall": 321,
+ "blank_g": 201.34,
+ "blade_g": 126.49,
+ "finished_g": 213.53,
+ "balance_x": -17.47,
+ "handle_thick": 18.5,
+ "tang_stress_20N_side_at_tip_mpa": 219.64,
+ "tang_stress_200N_down_100mm_out_mpa": 96.67,
+ "bevel_height": 0.65,
+ "tip_flex_20N_mm": 23.88,
+ "blade_stress_max_20N_side_mpa": 421.51,
+ "stations": [
+  {
+   "x": 0,
+   "edge_z": 0.0,
+   "spine_z": 48,
+   "height": 48.0,
+   "spine_t": 2.5,
+   "t_10mm_up": 0.8
+  },
+  {
+   "x": 25,
+   "edge_z": 0.2,
+   "spine_z": 48,
+   "height": 47.8,
+   "spine_t": 2.42,
+   "t_10mm_up": 0.78
+  },
+  {
+   "x": 50,
+   "edge_z": 0.78,
+   "spine_z": 48,
+   "height": 47.22,
+   "spine_t": 2.35,
+   "t_10mm_up": 0.77
+  },
+  {
+   "x": 75,
+   "edge_z": 1.76,
+   "spine_z": 47.76,
+   "height": 46.0,
+   "spine_t": 2.17,
+   "t_10mm_up": 0.75
+  },
+  {
+   "x": 100,
+   "edge_z": 3.13,
+   "spine_z": 46.32,
+   "height": 43.19,
+   "spine_t": 2.0,
+   "t_10mm_up": 0.73
+  },
+  {
+   "x": 125,
+   "edge_z": 5.21,
+   "spine_z": 43.54,
+   "height": 38.33,
+   "spine_t": 1.77,
+   "t_10mm_up": 0.72
+  },
+  {
+   "x": 150,
+   "edge_z": 9.36,
+   "spine_z": 39.41,
+   "height": 30.05,
+   "spine_t": 1.55,
+   "t_10mm_up": 0.75
+  },
+  {
+   "x": 175,
+   "edge_z": 15.82,
+   "spine_z": 33.89,
+   "height": 18.07,
+   "spine_t": 1.26,
+   "t_10mm_up": 0.86
+  },
+  {
+   "x": 190,
+   "edge_z": 20.87,
+   "spine_z": 29.89,
+   "height": 9.03,
+   "spine_t": 1.05,
+   "t_10mm_up": 1.05
+  }
+ ],
+ "checks": {
+  "finished weight 170 to 260 g": true,
+  "balance within 25 mm of the heel": true,
+  "stresses below one third of assumed yield": true,
+  "edge never dips below the heel": true,
+  "every pin has 6 mm of tang around it": true,
+  "fits the 11-piece block slot": true
+ }
+}
